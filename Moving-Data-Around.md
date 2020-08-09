@@ -1,4 +1,3 @@
-# Moving Data Around
 
 Find out the matrix length Using ***Lenght function*** 
 ```
